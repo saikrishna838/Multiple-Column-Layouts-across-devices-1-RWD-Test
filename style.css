@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+
+.primary-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+
+.secondary-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.success-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.info-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+.warning-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.dark-color {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: normal;
+    padding-top: 0px;
+    padding-bottom: 15px;
+    text-align: center;
+}
